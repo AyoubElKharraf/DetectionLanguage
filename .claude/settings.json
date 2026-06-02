@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse \"c:\\\\Users\\\\DELL\\\\Documents\\\\Master\\\\Master_M2I\\\\SEMESTRE 2\\\\Data Mining\\\\Projet\\\\ELKHARRAFAYOUB_BENBOUAZAMOHAMMED\" -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(dir \"c:\\\\Users\\\\DELL\\\\Documents\\\\Master\\\\Master_M2I\\\\SEMESTRE 2\\\\Data Mining\\\\Projet\\\\ELKHARRAFAYOUB_BENBOUAZAMOHAMMED\")",
+      "PowerShell(Remove-Item \"c:\\\\Users\\\\DELL\\\\Documents\\\\Master\\\\Master_M2I\\\\SEMESTRE 2\\\\Data Mining\\\\Projet\\\\ELKHARRAFAYOUB_BENBOUAZAMOHAMMED\\\\dataset.csv\" -Confirm:$false)"
+    ]
+  }
+}
